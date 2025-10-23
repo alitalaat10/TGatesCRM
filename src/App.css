@@ -1,0 +1,54 @@
+.App {
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+.main-content {
+  padding: var(--spacing-lg);
+  max-width: 1400px;
+  margin: 0 auto;
+  min-height: calc(100vh - 60px);
+}
+
+.main-content h1 {
+  color: var(--color-heading);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .main-content {
+    max-width: 100%;
+    padding: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    padding: var(--spacing-md);
+    min-height: calc(100vh - 56px);
+  }
+
+  .main-content h1 {
+    font-size: var(--font-size-xl);
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: var(--spacing-sm);
+    min-height: calc(100vh - 52px);
+  }
+
+  .main-content h1 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-sm);
+  }
+}
+
+@media (max-width: 320px) {
+  .main-content {
+    padding: 0.5rem;
+    min-height: calc(100vh - 48px);
+  }
+}
